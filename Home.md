@@ -22,3 +22,25 @@ Kursthemen zum Tag 1
 - [Using Shared Preferences (Guide)](http://developer.android.com/guide/topics/data/data-storage.html#pref)
 - [PreferenceActivity (API Reference mit Beispielcode)](http://developer.android.com/reference/android/preference/PreferenceActivity.html)
 - [PreferenceFragment (API Reference mit Beispielcode)](http://developer.android.com/reference/android/preference/PreferenceFragment.html)
+
+Kursthemen zum Tag 2
+--------------------
+1. Externe ContentProvider
+  1. Kontakte
+2. Implizite Intents
+  2. E-Mail Versand
+3. Einfacher Oberflächentest mit Monkey
+
+### Links
+#### Blogs
+- [Vogella: Using the Contact Content Provider](http://www.vogella.com/articles/AndroidSQLite/article.html#tutorialusecp_example)
+- [Vogella: Monkey](http://www.vogella.com/articles/AndroidTesting/article.html#monkey)
+
+#### Android Developer (Englisch)
+- [Contacts Provider (Guide)](http://developer.android.com/guide/topics/providers/contacts-provider.html)
+- [ContactsContract.Contacts (API Reference)](http://developer.android.com/reference/android/provider/ContactsContract.Contacts.html)
+- [Monkey (Tools)](http://developer.android.com/tools/help/monkey.html)
+
+#### Downloads
+- [K9 Mail (Download ohne Play Store)](http://code.google.com/p/k9mail/downloads/list)
+- [ASTRO File Manger](http://www.metago.net/download.php)
