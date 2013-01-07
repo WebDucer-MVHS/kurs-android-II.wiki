@@ -44,3 +44,24 @@ Kursthemen zum Tag 2
 #### Downloads
 - [K9 Mail (Download ohne Play Store)](http://code.google.com/p/k9mail/downloads/list)
 - [ASTRO File Manger](http://www.metago.net/download.php)
+
+Kursthemen zum Tag 3
+--------------------
+2. Nutzung von Fragmenten
+3. Nutzung einer Kompabilitätsbibliothek (in Verbindung mit ActionBar Sherlock)
+
+###Links###
+####Externe Bibliotheken####
+* [ActionBarSherlock](http://actionbarsherlock.com/)
+
+####Blogs####
+* [Vogella: Android supporting different screensize](http://www.vogella.com/articles/AndroidDifferentScreensize/article.html)
+* [Vogella: Fragments](http://www.vogella.com/articles/Android/article.html#fragments)
+
+####Android Developer (Englisch)####
+* [Building a Dynamic UI with Fragments (Training)](http://developer.android.com/training/basics/fragments/index.html)
+* [Supporting Tablets and Handsets (Guide)](http://developer.android.com/guide/practices/tablets-and-handsets.html)
+* [Fragments (Guide)](http://developer.android.com/guide/components/fragments.html)
+* [Fragment (API Reference)](http://developer.android.com/reference/android/app/Fragment.html)
+* [Using the Support Library (Training)](https://developer.android.com/training/basics/fragments/support-lib.html)
+* [Support Library (Tools)](http://developer.android.com/tools/extras/support-library.html)
