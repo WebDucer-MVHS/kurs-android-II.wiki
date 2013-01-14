@@ -86,4 +86,4 @@ Kursthemen zum Tag 4
 * [org.apache.http.client (API Reference)](http://developer.android.com/reference/org/apache/http/client/package-summary.html)
 * [HttpURLConnection (API Reference)](http://developer.android.com/reference/java/net/HttpURLConnection.html)
 * [Xml (API Reference)](http://developer.android.com/reference/android/util/Xml.html)
-* [org.json (ALI Reference)](http://developer.android.com/reference/org/json/package-summary.html)
+* [org.json (API Reference)](http://developer.android.com/reference/org/json/package-summary.html)
