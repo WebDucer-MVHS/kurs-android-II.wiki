@@ -65,3 +65,25 @@ Kursthemen zum Tag 3
 * [Fragment (API Reference)](http://developer.android.com/reference/android/app/Fragment.html)
 * [Using the Support Library (Training)](https://developer.android.com/training/basics/fragments/support-lib.html)
 * [Support Library (Tools)](http://developer.android.com/tools/extras/support-library.html)
+
+Kursthemen zum Tag 4
+--------------------
+1. Internet-Kommunikation
+    1. REST Zugriff auf GitHub Issues
+
+###Links###
+####Blogs####
+* [Vogella: JSON in Android - Tutorial](http://www.vogella.com/articles/AndroidJSON/article.html)
+* [Vogella: Android HTTP Access - Tutorial](http://www.vogella.com/articles/AndroidNetworking/article.html)
+* [Vodella: Android XML Processing with the XmlPullParser - Tutorial](http://www.vogella.com/articles/AndroidXML/article.html)
+
+####Android Developer (Englisch)####
+* [Connectivity (Guide)](http://developer.android.com/guide/topics/connectivity/index.html)
+* [Connecting to the Network (Training)](http://developer.android.com/training/basics/network-ops/connecting.html)
+* [Managing Network Usage (Training)](http://developer.android.com/training/basics/network-ops/managing.html)
+* [Parsing XML Data (Training)](http://developer.android.com/training/basics/network-ops/xml.html)
+* [Optimizing Downloads for Efficient Network Access (Training)](http://developer.android.com/training/efficient-downloads/efficient-network-access.html)
+* [org.apache.http.client (API Reference)](http://developer.android.com/reference/org/apache/http/client/package-summary.html)
+* [HttpURLConnection (API Reference)](http://developer.android.com/reference/java/net/HttpURLConnection.html)
+* [Xml (API Reference)](http://developer.android.com/reference/android/util/Xml.html)
+* [org.json (ALI Reference)](http://developer.android.com/reference/org/json/package-summary.html)
