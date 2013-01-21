@@ -88,3 +88,23 @@ Kursthemen zum Tag 4
 * [HttpURLConnection (API Reference)](http://developer.android.com/reference/java/net/HttpURLConnection.html)
 * [Xml (API Reference)](http://developer.android.com/reference/android/util/Xml.html)
 * [org.json (API Reference)](http://developer.android.com/reference/org/json/package-summary.html)
+
+Kursthemen Tag 5
+----------------
+1. Sensoren: GPS Daten abfragen
+2. Bug reporting: ACRA, Zubhium
+
+### Links
+### Bibliotheken
+- ACRA - Application Crash Report for Android([Code](https://github.com/ACRA/acra), [Download](http://www.acra.ch))
+- [Zubhium - Beta Deployment and Crashe Analytics](https://www.zubhium.com/)
+
+#### Blogs
+- [Vogella: Android Sensor - Tutorial](http://www.vogella.com/articles/AndroidSensor/article.html)
+
+### Android Developer
+- [Location and Sensors (Guide)](http://developer.android.com/guide/topics/sensors/index.html)
+- [Using the Location Manager (Training)](http://developer.android.com/training/basics/location/locationmanager.html)
+- [Location Strategies (Guide)](http://developer.android.com/guide/topics/location/strategies.html)
+- [LocationManager (API Reference)](http://developer.android.com/reference/android/location/LocationManager.html)
+- [Sensor (API Reference)](http://developer.android.com/reference/android/hardware/Sensor.html)
