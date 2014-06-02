@@ -20,6 +20,9 @@ Kursthemen zum Tag 1
 ### Design
 - [Android Asset Studio](http://romannurik.github.io/AndroidAssetStudio/)
 
+### Emulator
+- [Genymotion](http://www.genymotion.com/)
+
 
 ### Android Developer (Englisch)
 - [Device Compatibility](http://developer.android.com/guide/practices/compatibility.html)
