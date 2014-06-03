@@ -1,3 +1,27 @@
+Kursthemen zum Tag 2
+--------------------
+1. Cursor Loader
+2. Fragmente
+
+## Hausaufgabe Tag 2
+- Umstellung des Bearbeiten-Bildschirms auf Nutzung des Fragmentes
+- Korrektur des Querformat-Designs (Startseite)
+
+## Links
+### Blogs
+- [Vogella: Android supporting different screensize](http://www.vogella.com/articles/AndroidDifferentScreensize/article.html)
+- [Vogella: Fragments](http://www.vogella.com/tutorials/Android/article.html#components_fragments)
+
+### Android Developer (Englisch)
+- [Building a Dynamic UI with Fragments (Training)](http://developer.android.com/training/basics/fragments/index.html)
+- [Supporting Tablets and Handsets (Guide)](http://developer.android.com/guide/practices/tablets-and-handsets.html)
+- [Fragments (Guide)](http://developer.android.com/guide/components/fragments.html)
+- [Fragment (API Reference)](http://developer.android.com/reference/android/app/Fragment.html)
+- [Loaders (Guide)](http://developer.android.com/guide/components/loaders.html)
+- [Loaders (API Reference)](http://developer.android.com/reference/android/content/Loader.html)
+- [CursorLoader (API Reference)](http://developer.android.com/reference/android/content/CursorLoader.html)
+
+
 Kursthemen zum Tag 1
 --------------------
 
@@ -23,13 +47,7 @@ Kursthemen zum Tag 1
 ### Emulator
 - [Genymotion](http://www.genymotion.com/)
 
-
 ### Android Developer (Englisch)
 - [Device Compatibility](http://developer.android.com/guide/practices/compatibility.html)
 - [Action Bar](http://developer.android.com/guide/topics/ui/actionbar.html)
 - [Supporting Tablets and Handsets](http://developer.android.com/guide/practices/tablets-and-handsets.html)
-
-Kursthemen zum Tag 2
---------------------
-1. Cursor Loader
-2. Fragmente
