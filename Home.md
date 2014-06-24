@@ -1,3 +1,20 @@
+Kursthemen zum Tag 3
+--------------------
+1. Kombination von Fragmenten in einer Activity
+2. Crash Reporting
+
+## Hausaufgabe
+- In der geteilten Ansicht (AuflistungActivity in Querformat) sollen die Details nur lesend dargestellt werden (keine Bearbeitungsmöglichkeit)
+- Experimentieren mit unterschiedlichen Konfigurationen für ACRA (E-Mail Versand mit Dialog usw.)
+
+## Links
+### Crash Reporting Anbieter
+- [ACRA (Application Crash Reporting for Android)](http://acra.ch) - kostenlos, eigener Server möglich
+- [Dokumentation zu ACRA](https://github.com/ACRA/acra/wiki/BasicSetup)
+- [Crashlytics](https://www.crashlytics.com/) - kostenlos mit allen Features
+- [Bugsense](https://www.bugsense.com/) - kostenlos mit Einschränkungen
+
+
 Kursthemen zum Tag 2
 --------------------
 1. Cursor Loader
