@@ -1,3 +1,25 @@
+Kursthemen zum Tag 4
+--------------------
+1. Preferences - App Einstellungen
+2. Location Service - Positionierung mit GPS / WLAN / GSM
+
+## Hausaufgabe
+- EditFragment
+    - Koordinaten ausgeben
+    - Koordinaten über Button aktualisieren
+    - Speichern der Daten mit neuen Koordinaten
+- Einstellungen
+    - ACRA
+        - Crash Reporting aktivieren / deaktivieren
+- Startseite
+    - Einstellungen zu GPS-Tracking besser überprüfen
+
+## Links
+- [Location Strategies (Android Developer)](http://developer.android.com/guide/topics/location/strategies.html)
+- [Settings (Android Developer)](http://developer.android.com/guide/topics/ui/settings.html)
+- [Preferences (Vogella.com)](http://www.vogella.com/tutorials/AndroidFileBasedPersistence/article.html#preferences)
+- [Android Location API - Tutorial (VogelLa.com)](http://www.vogella.com/tutorials/AndroidLocationAPI/article.html)
+
 Kursthemen zum Tag 3
 --------------------
 1. Kombination von Fragmenten in einer Activity
