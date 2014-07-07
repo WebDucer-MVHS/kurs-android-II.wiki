@@ -1,3 +1,19 @@
+Kursthemen zum Tag 5
+--------------------
+1. Migration SQLite mit temporären Tabellen
+2. Zugriff auf Kamera- und Galerie-App (ohne Berechtigung), um auf Bilder zuzugreifen
+
+## Hausaufgaben
+- Breiten- und Längengrad-Augabe in `EditFragment` im Format `xx° yy' zz''` statt Dezimalschreibweise
+- Lesen des Bildes aus der Datenbank in `EditFragment`, wenn ein Bild in der Datenbank gespeichert wurde
+
+## Links
+- [Camera](http://developer.android.com/guide/topics/media/camera.html)
+- [Capturing Photos](http://developer.android.com/training/camera/index.html)
+- [Android Camera API - Tutorial (VogelLa.com)](http://www.vogella.com/tutorials/AndroidCamera/article.html)
+- [Contacts Provider](http://developer.android.com/guide/topics/providers/contacts-provider.html)
+
+
 Kursthemen zum Tag 4
 --------------------
 1. Preferences - App Einstellungen
