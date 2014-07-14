@@ -1,3 +1,14 @@
+Kursthemen zum Tag 6
+--------------------
+1. Adapter (Eigenimplementierung)
+
+## Hausaufgabe / Übungsaufgabe
+- Formatierte ausgabe der Koordinaten in der Auflistung der Einträge mit Hilfe des eigenen Adapters (zusätzlich zu Start und Endzeit)
+
+## Links
+- [Hold View Objects in a View Holder](http://developer.android.com/training/improving-layouts/smooth-scrolling.html#ViewHolder)
+- [Custom adapter implementations](http://www.vogella.com/tutorials/AndroidListView/article.html#adapterown)
+
 Kursthemen zum Tag 5
 --------------------
 1. Migration SQLite mit temporären Tabellen
