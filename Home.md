@@ -1,7 +1,24 @@
+Kursthemen zum Tag 1
+--------------------
+
+1. Abwärtkompabilität
+2. Fragmente
+
+## Hausaufgabe Tag 1
+- Umstellung der Listen und Bearbeitungs-Activities auf Fragmente
+
+
 ## Links
 
+### Fragmente
+- [Building a Dynamic UI with Fragments (Training)](http://developer.android.com/training/basics/fragments/index.html)
+- [Supporting Tablets and Handsets (Guide)](http://developer.android.com/guide/practices/tablets-and-handsets.html)
+- [Fragments (Guide)](http://developer.android.com/guide/components/fragments.html)
+- [Fragment (API Reference)](http://developer.android.com/reference/android/app/Fragment.html)
+- [Vogella: Android supporting different screensize](http://www.vogella.com/articles/AndroidDifferentScreensize/article.html)
+- [Vogella: Fragments](http://www.vogella.com/tutorials/Android/article.html#components_fragments)
+
 ### Kompabilitätsbibliotheken
-- [ActionBarSherlock - ActionBar Kompabilität](http://actionbarsherlock.com/)
 - [Backwards Compatibility](http://developer.android.com/design/patterns/compatibility.html)
 - [Support Library](http://developer.android.com/tools/support-library/index.html)
 - [Support Library Features](http://developer.android.com/tools/support-library/features.html)
