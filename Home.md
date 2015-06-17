@@ -1,5 +1,18 @@
-Kursthemen zum Tag 1
---------------------
+# Kursthemen zum tag 2
+
+1. Fragmente
+2. Monkey Runner
+
+## Hausaufgabe Tag 2
+- Anpassung des Detail-Lauyouts für Listenansicht im Querformat für bessere Usability
+
+## Links
+- [Monkey (Tutorial)](http://www.vogella.com/tutorials/AndroidTesting/article.html#monkey)
+- [UI/Application Exerciser Monkey](http://developer.android.com/tools/help/monkey.html)
+- [monkeyrunner](http://developer.android.com/tools/help/monkeyrunner_concepts.html)
+- [Testing Support Library](http://developer.android.com/tools/testing-support-library/index.html)
+
+# Kursthemen zum Tag 1
 
 1. Abwärtkompabilität
 2. Fragmente
