@@ -1,4 +1,19 @@
-# Kursthemen zum tag 2
+# Kursthemen zum Tag 3
+1. UnitTest mit Bordmitteln (JUnit und Instrumentation)
+2. Roboelectric
+
+
+## Hausaufgabe Tag 3
+- Oberflächen-Test, dass EditActivity richtig als `New` und `Edit` aufgerufen wird
+- Bei der Eingabe der Pause nur Zahlen (positiv) möglich sind
+- ContentProvider Test für negative Pause (incl. Implementierung Anpassungen, falls notwendig)
+
+## Links
+- [Testing Fundamentals (Android Developer)](http://developer.android.com/tools/testing/testing_android.html)
+- [Roboelectric](http://robolectric.org/getting-started/)
+- [Android application testing with the Android test framework (Vogella)](http://www.vogella.com/tutorials/AndroidTesting/article.html)
+
+# Kursthemen zum Tag 2
 
 1. Fragmente
 2. Monkey Runner
