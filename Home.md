@@ -1,6 +1,6 @@
 # Kursthemen zum Tag 3
 1. UnitTest mit Bordmitteln (JUnit und Instrumentation)
-2. Roboelectric
+2. Espresso
 
 
 ## Hausaufgabe Tag 3
@@ -12,6 +12,7 @@
 - [Testing Fundamentals (Android Developer)](http://developer.android.com/tools/testing/testing_android.html)
 - [Roboelectric](http://robolectric.org/getting-started/)
 - [Android application testing with the Android test framework (Vogella)](http://www.vogella.com/tutorials/AndroidTesting/article.html)
+- [Testing UI for a Single App](https://developer.android.com/training/testing/ui-testing/espresso-testing.html)
 
 # Kursthemen zum Tag 2
 
