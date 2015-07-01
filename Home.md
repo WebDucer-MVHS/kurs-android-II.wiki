@@ -1,3 +1,19 @@
+# Kursthemen zum Tag 4
+1. Internetverbindung herstellen und Inhalte laden / parsen.
+2. Versenden einer Email mit Anhang
+
+## Hausaufgabe Tag 4
+- Nutzen eines XML-Services und Ausgabe als HTML
+- Versenden einer HTML formatierten Email
+
+## Links
+- [Connecting to the Network (Android Developer)](http://developer.android.com/training/basics/network-ops/connecting.html)
+- [Managing Network Usage (Android Developer)](http://developer.android.com/training/basics/network-ops/managing.html)
+- [Parsing XML Data (Android Developer)](http://developer.android.com/training/basics/network-ops/xml.html)
+- [Android XML Processing with the XmlPullParser (Vogella)](http://www.vogella.com/tutorials/AndroidXML/article.html)
+- [Android Networking (Vogella)](http://www.vogella.com/tutorials/AndroidNetworking/article.html)
+- [JSON in Android (Vogella)](http://www.vogella.com/tutorials/AndroidJSON/article.html)
+
 # Kursthemen zum Tag 3
 1. UnitTest mit Bordmitteln (JUnit und Instrumentation)
 2. Roboelectric
