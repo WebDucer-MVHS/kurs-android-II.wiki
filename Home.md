@@ -1,3 +1,13 @@
+# Kursthemen zum Tag 5
+1. E-Mail Versand aus der App (implizite Intents)
+2. Flavors (unterschiedliche App Versionen aus derselben Code-Basis)
+
+## Links
+- [Configuring Gradle Builds (Android Tools)](https://developer.android.com/tools/building/configuring-gradle.html)
+- [Building Android applications with Gradle (Vogella)](http://www.vogella.com/tutorials/AndroidBuild/article.html)
+- [Sending Simple Data to Other Apps (Android Training)](http://developer.android.com/training/sharing/send.html)
+- [K9 mail Intents](https://github.com/k9mail/k-9/wiki/Intents)
+
 # Kursthemen zum Tag 4
 1. Internetverbindung herstellen und Inhalte laden / parsen.
 2. Versenden einer Email mit Anhang
