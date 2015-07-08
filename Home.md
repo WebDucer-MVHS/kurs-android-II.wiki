@@ -5,6 +5,7 @@
 ## Links
 - [Configuring Gradle Builds (Android Tools)](https://developer.android.com/tools/building/configuring-gradle.html)
 - [Building Android applications with Gradle (Vogella)](http://www.vogella.com/tutorials/AndroidBuild/article.html)
+- [Building Multiple Editions of an Android App with Gradle](http://blog.robustastudio.com/mobile-development/android/building-multiple-editions-of-android-app-gradle/)
 - [Sending Simple Data to Other Apps (Android Training)](http://developer.android.com/training/sharing/send.html)
 - [K9 mail Intents](https://github.com/k9mail/k-9/wiki/Intents)
 
