@@ -14,6 +14,7 @@
 - Constraint Layout
 - Storage Access Framework (Dateizugriff)
 - Crash Reporting
+- Quick Actions
 
 # Kursthemen zum Tag 1
 
