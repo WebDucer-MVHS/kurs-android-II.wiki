@@ -14,7 +14,34 @@
 - Constraint Layout
 - Storage Access Framework (Dateizugriff)
 - Crash Reporting
-- Quick Actions
+- Quick-Actions
+
+# Kursthemen zum Tag 2
+
+- Tests
+	- Monkey Runner
+	- Lokale Tests mit JUnit4
+	- Lokale Tests mit Mockito
+	- Instrumentalisierte Tests aus dem Emulator / Gerät für Content Provider
+	- Instrumentalisierte Tests für UI mit Espresso
+
+## Monkey Runner
+
+```bash
+adb shell monkey -p de.mvhs.android.zeiterfassung -v 2000
+```
+
+- `-p` ist der Package-Name der App, die getestet werdeb soll
+- `-v` gibt die Anzahl der Aktiones des _Affen_
+
+## Links
+
+- [JUnit4 - Getting Started](https://github.com/junit-team/junit4/wiki/Getting-started)
+- [Tutorials zu Android (auch Testing von Lars Vogel)](http://www.vogella.com/tutorials/android.html)
+- [Getting Started with Testing (Google)](https://developer.android.com/training/testing/start/index.html)
+- [Building Local Unit Tests (Google)](https://developer.android.com/training/testing/unit-testing/local-unit-tests.html)
+- [Testing Your Content Provider (Google)](https://developer.android.com/training/testing/integration-testing/content-provider-testing.html)
+- [Testing UI for a Single App (Google)](https://developer.android.com/training/testing/ui-testing/espresso-testing.html)
 
 # Kursthemen zum Tag 1
 
