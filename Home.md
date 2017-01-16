@@ -5,16 +5,17 @@
 	- **JUnit 4**
 	- **Android Tests**
 	- **UI Tests (Test Recorder)**
-- Binding
-- Camera / Galery (implizite Intents)
-- GPS / Beschleunigungssensor (System Services)
-- Widgets
-- Internet Zugriff (REST / Sockets)
-- Java 8 mit Lambda-Expressions
-- Constraint Layout
-- Storage Access Framework (Dateizugriff)
-- Crash Reporting
-- Quick-Actions
+
+1. Internet Zugriff (REST / Sockets)
+2. Crash Reporting
+3. GPS / Beschleunigungssensor (System Services)
+4. Storage Access Framework (Dateizugriff)
+5. Binding
+6. Camera / Galery (implizite Intents)
+7. Java 8 mit Lambda-Expressions
+8. Widgets
+9. Constraint Layout
+10. Quick-Actions
 
 # Kursthemen zum Tag 2
 
