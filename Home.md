@@ -17,6 +17,26 @@
 9. Constraint Layout
 10. Quick-Actions
 
+# Kursthemen zum Tag 3
+
+- Crash Reporting
+	- ACRA mit E-Mail Anbindung
+- Fravours
+
+## Links
+### Crash Reporting
+- [Crashlytics von Fabric (Twitter)](https://fabric.io/kits/android/crashlytics)
+- [Firebase Crash Reporting (Goolge)](https://firebase.google.com/docs/crash/)
+- [ACRA [Application Crash Reportign for Android]](http://www.acra.ch/)
+	- [Acralyser (Backend für ACRA)](https://github.com/ACRA/acralyzer)
+	- [Tracepot (Backend für ACRA)](http://www.tracepot.com/)
+- [Hockey App (Microsoft)](https://www.hockeyapp.net/features/crashreports/)
+
+### Flavours
+
+- [Configure Build Variants](https://developer.android.com/studio/build/build-variants.html)
+- [Using Android Content Providers With Multiple Package Names](http://www.kevinrschultz.com/blog/2014/03/23/using-android-content-providers-with-multiple-package-names/)
+
 # Kursthemen zum Tag 2
 
 - Tests
