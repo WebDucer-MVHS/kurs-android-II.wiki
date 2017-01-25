@@ -6,8 +6,8 @@
 	- **Android Tests**
 	- **UI Tests (Test Recorder)**
 
-1. Internet Zugriff (REST / Sockets)
-2. Crash Reporting
+1. **Internet Zugriff (REST)**
+2. **Crash Reporting**
 3. GPS / Beschleunigungssensor (System Services)
 4. Storage Access Framework (Dateizugriff)
 5. Binding
@@ -16,6 +16,24 @@
 8. Widgets
 9. Constraint Layout
 10. Quick-Actions
+
+# Kursthemen zum Tag 4
+- Internetverbindung herstellen und Inhalte laden / parsen.
+- Versenden einer Email mit Anhang
+
+## Links
+
+- [Connecting to the Network (Android Developer)](http://developer.android.com/training/basics/network-ops/connecting.html)
+- [Managing Network Usage (Android Developer)](http://developer.android.com/training/basics/network-ops/managing.html)
+- [Parsing XML Data (Android Developer)](http://developer.android.com/training/basics/network-ops/xml.html)
+- [Android XML Processing with the XmlPullParser (Vogella)](http://www.vogella.com/tutorials/AndroidXML/article.html)
+- [Android Networking (Vogella)](http://www.vogella.com/tutorials/AndroidNetworking/article.html)
+- [JSON in Android (Vogella)](http://www.vogella.com/tutorials/AndroidJSON/article.html)
+
+### Alternative clients
+
+- [OkHttp](http://square.github.io/okhttp/)
+- [Retrofit (REST API) Client](https://square.github.io/retrofit/)
 
 # Kursthemen zum Tag 3
 
