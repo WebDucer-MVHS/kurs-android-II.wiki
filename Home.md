@@ -8,14 +8,28 @@
 
 1. **Internet Zugriff (REST)**
 2. **Crash Reporting**
-3. GPS / Beschleunigungssensor (System Services)
+3. **GPS / Beschleunigungssensor (System Services)**
 4. Storage Access Framework (Dateizugriff)
 5. Binding
-6. Camera / Galery (implizite Intents)
+6. **Camera / Galery (implizite Intents)**
 7. Java 8 mit Lambda-Expressions
 8. Widgets
 9. Constraint Layout
 10. Quick-Actions
+
+# Kursthemen zum Tag 5
+
+1. Positionsbestimmung (GPS/Glonas/WLAN)
+2. Kammera und Gallery-Zugriff
+3. Annäherungssensor-Zugriff
+
+## Links
+- [Location and Maps (API Guides)](http://developer.android.com/guide/topics/location/index.html)
+- [Location Strategies (API Guides)](http://developer.android.com/guide/topics/location/strategies.html)
+- [Android Location API (Vogella)](http://www.vogella.com/tutorials/AndroidLocationAPI/article.html)
+- [Take a Photo with the Camera App (Training)](http://developer.android.com/training/camera/photobasics.html#TaskCaptureIntent)
+- [Android Camera API (Vogella)](http://www.vogella.com/tutorials/AndroidCamera/article.html)
+- [Sensors Overview (Guide)](http://developer.android.com/guide/topics/sensors/sensors_overview.html)
 
 # Kursthemen zum Tag 4
 - Internetverbindung herstellen und Inhalte laden / parsen.
