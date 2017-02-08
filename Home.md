@@ -9,13 +9,25 @@
 1. **Internet Zugriff (REST)**
 2. **Crash Reporting**
 3. **GPS / Beschleunigungssensor (System Services)**
-4. Storage Access Framework (Dateizugriff)
-5. Binding
+4. **Storage Access Framework (Dateizugriff)**
+5. **Binding**
 6. **Camera / Galery (implizite Intents)**
 7. Java 8 mit Lambda-Expressions
 8. Widgets
 9. Constraint Layout
 10. Quick-Actions
+
+# Kursthemen zum Tag 6
+
+1. Storage Access Framework
+2. Android Bindings
+
+## Links
+
+- [Open Files using Storage Access Framework (Android Developer)](https://developer.android.com/guide/topics/providers/document-provider.html)
+- [Data Binding Library (Android Developer)](https://developer.android.com/topic/libraries/data-binding/index.html)
+- [Using data binding in Android (Vogella)](http://www.vogella.com/tutorials/AndroidDatabinding/article.html)
+- [How to Use Android Data Binding (Developer.com)](http://www.developer.com/ws/android/programming/how-to-use-android-data-binding.html)
 
 # Kursthemen zum Tag 5
 
