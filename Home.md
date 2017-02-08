@@ -17,6 +17,13 @@
 9. Constraint Layout
 10. Quick-Actions
 
+# Weiterführende Links
+
+- [Android Udacity Kurse](https://de.udacity.com/courses/android/)
+- [Podcast: Android Fragmented](http://fragmentedpodcast.com/)
+- [Podcast: Android Developer Backstage](http://androidbackstage.blogspot.de/)
+- [Youtube: Android Developer](https://www.youtube.com/user/androiddevelopers/playlists)
+
 # Kursthemen zum Tag 6
 
 1. Storage Access Framework
